@@ -1,5 +1,3 @@
-[English](README.md) | [简体中文](README.zh-CN.md)
-
 # PocketShare
 
 Turn folders and files on your Windows PC into simple links under one share root, then browse them from your phone over LAN or Tailscale via HTTP — only links are created, original files are never moved.
