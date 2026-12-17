@@ -14,7 +14,7 @@ Single exe (~12 MB, built with PyInstaller), no Python required on the target ma
 - **Built-in HTTP server**: serves the share root on `0.0.0.0:8765` from an in-process thread — click "Start sharing service" to turn it on
 - **Auto-detected addresses**: shows your Tailscale IP (if available) and LAN IP, each with a one-click Copy button
 - **Any folder or file**: add sources from anywhere; settings dialog lets you change the share root and port (default `%USERPROFILE%\PhoneShare`, port 8765)
-- **Search & filter** (All / Shared / Off), dark / light theme, English / Chinese UI
+- **Search & filter** (All / Shared / Off), theme: follow system / light / dark, English / Chinese UI
 - **Safe unshare**: removing a junction or symlink never deletes the target content
 
 ## Requirements
@@ -90,7 +90,7 @@ pocketshare/
 - **内置 HTTP 服务**：进程内线程在 `0.0.0.0:8765` 提供共享根目录——点「启动共享服务」开启
 - **自动识别地址**：显示 Tailscale IP（如有）与局域网 IP，各自带一键复制按钮
 - **任意文件夹或文件**：可从任何位置添加来源；设置对话框可改共享根目录与端口（默认 `%USERPROFILE%\PhoneShare`，端口 8765）
-- **搜索与筛选**（全部 / 已开启 / 未开启）、深浅色主题、中英文界面
+- **搜索与筛选**（全部 / 已开启 / 未开启）、主题：跟随系统 / 浅色 / 深色、中英文界面
 - **安全取消共享**：移除联接或符号链接永远不会删除目标内容
 
 ## 环境要求

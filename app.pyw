@@ -589,8 +589,18 @@ class App(tk.Tk):
         return int(round(px * self.scale))
 
     def _toggle_theme(self):
-        set_theme(not IS_DARK)
-        self.cfg["theme"] = "dark" if IS_DARK else "light"
+        order = ("auto", "light", "dark")
+        cur = self.cfg.get("theme", "auto")
+        if cur not in order:
+            cur = "auto"
+        nxt = order[(order.index(cur) + 1) % len(order)]
+        self.cfg["theme"] = nxt
+        if nxt == "dark":
+            set_theme(True)
+        elif nxt == "light":
+            set_theme(False)
+        else:
+            set_theme(detect_system_dark())
         save_config(self.cfg)
         self._rebuild_ui()
 
@@ -659,7 +669,13 @@ class App(tk.Tk):
             command=self._open_settings)
         settings_btn.pack(side="right", padx=(self.S(6), 0), pady=(self.S(2), 0))
 
-        theme_txt = T("☀ 浅色", "☀ Light") if IS_DARK else T("🌙 深色", "🌙 Dark")
+        _cur_theme = self.cfg.get("theme", "auto")
+        if _cur_theme == "dark":
+            theme_txt = T("🌙 深色", "🌙 Dark")
+        elif _cur_theme == "light":
+            theme_txt = T("☀ 浅色", "☀ Light")
+        else:
+            theme_txt = T("🌓 跟随系统", "🌓 Auto")
         theme_btn = tk.Button(
             right_head, text=theme_txt,
             bg=CARD, fg=T1, activebackground=BG_HOVER, bd=0, cursor="hand2",
