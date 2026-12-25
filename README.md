@@ -64,7 +64,7 @@ pocketshare/
 ├─ app.ico
 ├─ build.ps1            # PyInstaller onefile build
 ├─ docs/screenshot-en.png
-├─ README.md / README.zh-CN.md
+├─ README.md
 └─ LICENSE (MIT)
 ```
 
@@ -140,7 +140,7 @@ pocketshare/
 ├─ app.ico
 ├─ build.ps1            # PyInstaller onefile 构建
 ├─ docs/screenshot.png
-├─ README.md / README.zh-CN.md
+├─ README.md
 └─ LICENSE (MIT)
 ```
 
